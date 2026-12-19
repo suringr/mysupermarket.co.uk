@@ -1,0 +1,16 @@
+{
+  "provider_id": "uk.food-inflation",
+  "title": "UK Food Inflation (CPI)",
+  "type": "inflation-trends",
+  "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7c8/mm23/data",
+  "region": "uk",
+  "status": "fresh",
+  "confidence": "high",
+  "fetched_at_utc": "2026-12-19T16:39:06.956Z",
+  "last_official_update": "2026-11-01T00:00:00.000Z",
+  "signal": {
+    "food_inflation_yoy_percent": 144.4,
+    "period": "2026 NOV",
+    "is_stale": false
+  }
+}
