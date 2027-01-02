@@ -1,0 +1,23 @@
+[
+  {
+    "id": "alerts",
+    "title": "Safety Alerts",
+    "type": "alerts-recalls",
+    "status": "fresh",
+    "updated": "2027-01-02T05:14:16.962Z"
+  },
+  {
+    "id": "uk.food-inflation",
+    "title": "UK Food Inflation (CPI)",
+    "type": "inflation-trends",
+    "status": "fresh",
+    "updated": "2027-01-02T05:14:17.280Z"
+  },
+  {
+    "id": "uk.eggs.pressure",
+    "title": "Eggs",
+    "type": "price-pressure",
+    "status": "fresh",
+    "updated": "2027-01-02T05:14:17.442Z"
+  }
+]
